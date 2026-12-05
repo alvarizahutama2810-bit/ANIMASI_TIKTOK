@@ -1,0 +1,5 @@
+KLIK DI CONSOLE 
+python hand_effects.py
+
+SETELAH ITU KLIK CONSOLE LAGI
+python -m pip install opencv-python mediapipe numpy
