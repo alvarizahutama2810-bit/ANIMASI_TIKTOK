@@ -1,5 +1,30 @@
-KLIK DI CONSOLE
+1. Instal library
+Masukkan perintah berikut satu per satu di Terminal:
+python -m pip install --upgrade pip
+
+Kemudian instal OpenCV:
+python -m pip install opencv-python
+
+Instal MediaPipe:
+python -m pip install mediapipe
+
+Instal NumPy:
+python -m pip install numpy
+
+2. Pastikan library sudah terinstal
+Ketik:
+python -c "import cv2, mediapipe, numpy; print('SEMUA LIBRARY BERHASIL')"
+
+Jika muncul SEMUA LIBRARY BERHASIL, berarti instalasi berhasil.
+3. Jalankan program kamera
+Dari gambar kamu, lokasi file hand_effects.py ada di folder Downloads.
+
+Jadi, ketik:
+cd "$env:USERPROFILE\Downloads"
+
+Kemudian jalankan:
 python hand_effects.py
 
-SETELAH ITU KLIK CONSOLE LAGI
-python -m pip install opencv-python mediapipe numpy
+4. Kalau kamera belum terbuka
+Pastikan kode Python kamu menggunakan:
+cap = cv2.VideoCapture(0)
